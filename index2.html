@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - SHKATELOV CREW</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    
+    
+    <input type="checkbox" id="modal-toggle" class="modal-checkbox">
+    
+    
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="logo.jpg" alt="SHKATELOV CREW" class="logo-img">
+        <span class="logo-text">SHKATELOV CREW</span>
+    </a>
+</div>
+            
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="index2.html" class="nav-link active">Услуги</a>
+            </div>
+
+            <label for="menu-toggle" class="mobile-menu-btn">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </label>
+        </div>
+
+        <div class="mobile-menu">
+            <a href="index.html">Главная</a>
+            <a href="index2.html">Услуги</a>
+        </div>
+    </nav>
+
+    
+    <main class="services-page">
+       
+        <section class="services-hero">
+            <div class="hero-overlay"></div>
+            <img src="cons4.jpg" alt="Наши услуги" class="hero-bg2">
+            
+        </section>
+
+        
+        <section class="services">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="service-icon">🔨</div>
+                            <h4>Монтаж сцены</h4>
+                        </div>
+                        <div class="service-content">
+                            <h3>Монтаж сцен и конструкций</h3>
+                            <ul>
+                                <li>✓ Установка сценических конструкций любой сложности</li>
+                                <li>✓ Монтаж трассовых систем</li>
+                                <li>✓ Подвес звукового и светового оборудования</li>
+                                <li>✓ Работа с различными типами сцен</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="service-icon">💡</div>
+                            <h4>Оборудование</h4>
+                        </div>
+                        <div class="service-content">
+                            <h3>Работа с оборудованием</h3>
+                            <ul>
+                                <li>✓ Установка звукового оборудования</li>
+                                <li>✓ Монтаж светового оборудования</li>
+                                <li>✓ Подключение и настройка техники</li>
+                                <li>✓ Тестирование всех систем</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="service-icon">🎯</div>
+                            <h4>Поддержка</h4>
+                        </div>
+                        <div class="service-content">
+                            <h3>Техническая поддержка</h3>
+                            <ul>
+                                <li>✓ Сопровождение мероприятий</li>
+                                <li>✓ Оперативное решение технических вопросов</li>
+                                <li>✓ Контроль безопасности конструкций</li>
+                                <li>✓ Дежурство специалистов 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <div class="service-icon">📦</div>
+                            <h4>Демонтаж</h4>
+                        </div>
+                        <div class="service-content">
+                            <h3>Демонтаж и вывоз</h3>
+                            <ul>
+                                <li>✓ Быстрый и безопасный демонтаж</li>
+                                <li>✓ Вывоз оборудования</li>
+                                <li>✓ Приведение площадки в порядок</li>
+                                <li>✓ Утилизация расходных материалов</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="contact-form" id="contactForm">
+                    <h2>Свяжитесь с нами</h2>
+                    <p class="form-description">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+                    
+                    <form action="https://formsubmit.co/shkatelovsemen@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Новая заявка с сайта">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value=https://sashasamura.github.io/finalpr/index2.html>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Ваше имя *" required minlength="2" pattern="[А-Яа-яA-Za-z\s]{2,}">
+                                <span class="error">Имя должно содержать минимум 2 символа</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email *" required>
+                                <span class="error">Введите корректный email адрес</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Телефон *" required minlength="10" pattern="[\d\s\+\-\(\)]{10,}">
+                            <span class="error">Введите корректный номер телефона (минимум 10 цифр)</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Расскажите о вашем мероприятии *" rows="5" required minlength="10"></textarea>
+                            <span class="error">Сообщение должно содержать минимум 10 символов</span>
+                        </div>
+                        <label for="modal-toggle" class="btn-primary btn-full btn-submit">Отправить заявку</label>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+       
+        <footer>
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <img src="logo.jpg" alt="SKATELOV CREW" class="footer-logo">
+                        <h3>SKATELOV CREW</h3>
+                        <p>Профессиональная установка концертных площадок</p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Контакты</h3>
+                        <p>📞 <a href="tel:+420608492338">+420 608 492 338</a></p>
+                        <p>✉️ <a href="mailto:shkatelovsemen@gmail.com">shkatelovsemen@gmail.com</a></p>
+                        <p>📍 Prague, Czech Republic</p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Режим работы</h3>
+                        <p>Пн-Вс: 9:00-18:00</p>
+                        <p>Экстренная связь</p>
+                        <p>в любое время</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SHKATELOV CREW. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+   
+    <div class="modal">
+        <label for="modal-toggle" class="modal-overlay"></label>
+        <div class="modal-content">
+            <label for="modal-toggle" class="modal-close">&times;</label>
+            <div class="modal-icon">✓</div>
+            <h3>Заявка отправлена!</h3>
+            <p>Спасибо за обращение. Мы свяжемся с вами в ближайшее время.</p>
+            <label for="modal-toggle" class="btn-primary">Закрыть</label>
+        </div>
+    </div>
+    <script src="script.js"></script> 
+</body>
+</html>
